@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.wedeer"
+    namespace = "com.example.weather"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.wedeer"
+        applicationId = "com.example.weather"
         minSdk = 33
         targetSdk = 36
         versionCode = 1

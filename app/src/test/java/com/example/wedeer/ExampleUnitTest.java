@@ -1,4 +1,4 @@
-package com.example.wedeer;
+package com.example.weather;
 
 import org.junit.Test;
 
